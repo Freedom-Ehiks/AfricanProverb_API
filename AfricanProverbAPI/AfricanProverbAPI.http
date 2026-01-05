@@ -1,0 +1,6 @@
+@AfricanProverbAPI_HostAddress = http://localhost:5005
+
+GET {{AfricanProverbAPI_HostAddress}}/africanproverbapi/
+Accept: application/json
+
+###
